@@ -15,7 +15,7 @@ Layout de uma rede social voltada para compartilhamento de viagens, desenvolvido
 
 ## 💡 Sobre
 
-Projeto criado para praticar estruturação semântica de páginas e estilização com CSS puro, como parte dos estudos da trilha Full Stack da Rocketseat. O layout foi construído majoritariamente com **CSS Grid**, trabalhando organização de seções, alinhamento de conteúdo e responsividade.
+Projeto criado para praticar estruturação semântica de páginas e estilização com CSS puro, como parte dos estudos da trilha Full Stack da Rocketseat. O layout foi construído majoritariamente com **Flexbox**, trabalhando alinhamento, distribuição de espaço entre elementos e responsividade.
 
 ## ⚙️ Como rodar
 
